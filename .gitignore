@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+.electron/
+dist/
+release/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and test output
+*.log
+coverage/
+.vitest/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
